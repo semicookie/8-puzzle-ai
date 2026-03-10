@@ -18,5 +18,5 @@ The puzzle consists of a **3×3 grid with eight numbered tiles and one empty spa
 Open `index.html` in any web browser.
 
 ## Links
-Live App: https://yourusername.github.io/8-puzzle-ai  
-GitHub Repository: https://github.com/yourusername/8-puzzle-ai
+Live App: https://semicookie.github.io/8-puzzle-ai  
+GitHub Repository: https://github.com/semicookie/8-puzzle-ai
